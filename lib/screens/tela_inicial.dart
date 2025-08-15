@@ -220,24 +220,14 @@ class _TelaInicialState extends State<TelaInicial> {
                 _totaisPorCategoria['autorizadas']!,
                 _contagemArquivos['autorizadas']!,
               ),
-              const Divider(height: 20, thickness: 1),
-              _buildTotalRow(
-                'TOTAL Emissões Próprias',
-                _totalEmissaoPropria,
-                _contagemArquivos['autorizadas']!,
-              ),
+              
               const Divider(height: 20, thickness: 1, color: Colors.blueGrey),
               _buildTotalRow(
                 'Entrada de Fornecedor',
                 _totaisPorCategoria['entradaFornecedor']!,
                 _contagemArquivos['entradaFornecedor']!,
               ),
-              const Divider(height: 20, thickness: 1),
-              _buildTotalRow(
-                'TOTAL Terceiros',
-                _totalTerceiros,
-                _contagemArquivos['entradaFornecedor']!,
-              ),
+             
               const SizedBox(height: 50),
               if (_dadosFornecedores.isNotEmpty) ...[
                 const Text(
